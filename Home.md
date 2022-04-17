@@ -2,4 +2,5 @@
 
 # PROPERTYS
 
+* _Classe tipo 'conteiner', criada para o transporte de propriedades._
 
